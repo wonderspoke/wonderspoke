@@ -13,7 +13,7 @@
 
  <p align="center"
 
- 𑣲 ‎‎[𝓢traw](https://wonderspoke.straw.page) , [𝓐tabook](https://thoughts.atabook.org/) , [𝓟rns](https://en.pronouns.page/@wonderspoke) , (https://decomytree.net/t/cyLLFZ) .ᐟ
+ 𑣲 ‎‎[𝓢traw](https://wonderspoke.straw.page) , [𝓐tabook](https://thoughts.atabook.org/) , [𝓟rns](https://en.pronouns.page/@wonderspoke) , [Sign this pls!](https://decomytree.net/t/cyLLFZ) .ᐟ
  
 </details>
 
